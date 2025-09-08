@@ -21,7 +21,7 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 ![image](http://i.ytimg.com/vi/NPZw83Iypzg/sddefault.jpg)
 - https://www.youtube.com/watch?v=NPZw83Iypzg
 
-## 
+## How To Set Well Pressure Tank Air Pressure 
 ![image](http://i.ytimg.com/vi/GV1BLlCjqe4/sddefault.jpg)
 - https://www.youtube.com/watch?v=GV1BLlCjqe4
 - He is also using some sensor connected to the pump/power panel to monitor and notification to his watch... sense.com
@@ -33,7 +33,7 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 ***
 
-# Installation
+# Installation Parts
 
 * Use a 1" sharkbite coupler after tank, even though 1" PVC coupler can work, they can easily leak
 
