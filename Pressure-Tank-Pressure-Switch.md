@@ -1,10 +1,22 @@
 
 # Question and Answers
 
-## what is the reasons for pre-pressure set to Cut-In + 2PSI?
+## what are the reasons for setting the initial tank pressure to switch Cut-In pressure MINUS 2PSI?
+
+### Case1 (High): Initial Pressure = 32 and Switch Cut-In = 30 
+
+* All Water in tank is pushed out and switch Cut-In does NOT trigger ???
+
+### Case 2 (Too Low): Initial Pressure = 20 and Switch Cut-In = 30
+
+* ???
+
+### Case 3 (Just Right): Initial Pressure = 28 and Switch Cut-In = 30
+
+* ???
 
 
-
+## TODO Misc....
 @NOC  
 why did the pressure drop slowly GRADUALLY from 55 to 42 PSI when we opened the hose sprayer for about 2 min, but then visibly the arrow moves fast from 42 to ~30 as if suddenly there is a loss of pressure (large leak)
 
