@@ -3,6 +3,8 @@
 
 ## What are the reasons for setting the initial tank pressure to switch Cut-In pressure MINUS 2 PSI?
 
+* Initial tank pressure is also known as Pre-Charge
+
 ### Case1 (Too High): Initial Pressure = 32 and Switch Cut-In = 30 
 
 * All Water in tank is pushed out and switch Cut-In does NOT trigger 
