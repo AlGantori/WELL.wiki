@@ -67,6 +67,8 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 #### Buy Monitor - Sense
 - starting at $300
 - https://sense.com/homes/buy-monitor/
+<img alt="image" src="https://github.com/user-attachments/assets/87446103-977d-46c7-96f5-7b8b566d42db" />
+
 
 ***
 
