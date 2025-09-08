@@ -1,0 +1,54 @@
+
+# Question and Answers
+
+## what is the reasons for pre-pressure set to Cut-In + 2PSI?
+
+
+
+@NOC  
+why did the pressure drop slowly GRADUALLY from 55 to 42 PSI when we opened the hose sprayer for about 2 min, but then visibly the arrow moves fast from 42 to ~30 as if suddenly there is a loss of pressure (large leak)
+
+Could this behavior be the effect? of a bad check valve at the submersible pump? 
+which seals at high pressure but opens when the pressure reduces to 42 PSI?
+
+Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle drops slowly/gradually until the pressure gauge reads 30 PSI before the switch kicks-in.
+
+***
+
+# Videos
+
+## 
+![image](http://i.ytimg.com/vi/Ts7jxxw8GuA/sddefault.jpg)
+- https://www.youtube.com/watch?v=NPZw83Iypzg
+
+## 
+![image](http://i.ytimg.com/vi/Ts7jxxw8GuA/sddefault.jpg)
+- He is also using some sensor connected to the pump/power panel to monitor and notification to his watch... sense.com
+- https://www.youtube.com/watch?v=GV1BLlCjqe4
+
+## Buy Monitor - Sense
+- starting at $300
+- https://sense.com/homes/buy-monitor/
+
+***
+
+# Installation
+
+* Use a 1" sharkbite coupler after tank, even though 1" PVC coupler can work, they can easily leak
+
+## 
+
+<img alt="image" src="https://github.com/user-attachments/assets/14a63d73-beb0-401d-b66e-8a02fa606a5e" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/cdabc37b-3559-4f6c-82ef-e17550e3c5ca" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/77236b60-c70c-47dd-a8a7-e6fa3d4acac8" />
+
+<img alt="image" src="https://github.com/user-attachments/assets/9c399e69-c218-4fb9-becc-92b3461e2bc0" />
+
+
+![439e52f5-60af-48b5-a7f5-e7ee79946198](https://github.com/user-attachments/assets/7313d44a-503e-4fa6-92ce-3cebf0dbb6fe)
+
+
+
+![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
