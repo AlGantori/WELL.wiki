@@ -29,6 +29,12 @@
 * ???
 
 ***
+## Pump cycles periodically even though no faucets are open.
+* pressure reaches Cut-Off, but soon after, pressure drops slowly or fast
+* Check valve is leaking or stuck open.
+* ???
+
+***
 ## TODO Misc....
 @NOC  
 why did the pressure drop slowly GRADUALLY from 55 to 42 PSI when we opened the hose sprayer for about 2 min, but then visibly the arrow moves fast from 42 to ~30 as if suddenly there is a loss of pressure (large leak)
