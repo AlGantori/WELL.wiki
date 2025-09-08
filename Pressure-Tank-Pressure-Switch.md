@@ -104,15 +104,24 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 ![439e52f5-60af-48b5-a7f5-e7ee79946198](https://github.com/user-attachments/assets/7313d44a-503e-4fa6-92ce-3cebf0dbb6fe)
 
 
-##  Convert 1" FPT to Hose Garden using MIP to MHT  (brass)
+--- 
+## Convert 1" FIP to 3/4" FIP
+<img alt="image" src="https://github.com/user-attachments/assets/7ebd0a91-b09b-4125-81d9-5339dbb02ec0" />
+- https://www.homedepot.com/p/Everbilt-1-in-MIP-x-3-4-in-FIP-Red-Brass-Bushing-Fitting-802079/300096122
+
+
+##  Convert 3/4 FPT to Hose Garden using MIP to MHT  (brass)
 ![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
+- https://www.homedepot.com/p/Everbilt-3-4-in-MHT-x-3-4-MIP-or-1-2-in-FIP-Brass-Multi-Adapter-Fitting-801709/300095988?MERCH=REC-_-brand_based_collection-_-300095972-_-0-_-n/a-_-n/a-_-n/a-_-n/a-_-n/a
+
+
 
 
 ---
 ## 4 oz. Tru-Blu Pipe Thread Sealant with PTFE
 -  Use Tru-Blu in addition to Teflon Tape
 <img  alt="image" src="https://github.com/user-attachments/assets/5ed487d7-3be8-4774-8eff-2c59c642798e" />
-
+- https://www.homedepot.com/p/RectorSeal-4-oz-Tru-Blu-Pipe-Thread-Sealant-with-PTFE-31630/203490732
 
 
 ---
