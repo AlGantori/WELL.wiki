@@ -17,17 +17,18 @@
 
 * The tank pressure reaches 30 PSI and the pump kicks-in, 
 
-
+***
 ## Cut-Off pressure set too high eg. 80 PSI
 * pump struggles to reach target pressure
 * may burn the pump
 
+***
 ## Pressure jumps from very low to very high and pumps shuts-off
 * Tank initial pressure is too low
 * Tank is water logged, membrane has ruptured
 * ???
 
-
+***
 ## TODO Misc....
 @NOC  
 why did the pressure drop slowly GRADUALLY from 55 to 42 PSI when we opened the hose sprayer for about 2 min, but then visibly the arrow moves fast from 42 to ~30 as if suddenly there is a loss of pressure (large leak)
