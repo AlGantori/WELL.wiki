@@ -67,10 +67,11 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 ![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
 
-## a 1 1/4 to 1" reducer 
+## a 1 1/4 to 1" reducer PVC
 ![d32d9ef9-d662-472e-8d48-cbc400f07fac](https://github.com/user-attachments/assets/e1b57404-85a5-4ead-88c8-f1f6b15c66fb)
-
 - https://www.homedepot.com/p/Charlotte-Pipe-1-1-4-in-x-1-in-PVC-Schedule-40-Reducer-Bushing-PVC-02112-2600HD/203850932
+
+
 
 # Pressure Tanks
 
