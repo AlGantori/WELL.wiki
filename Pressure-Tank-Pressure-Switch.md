@@ -24,7 +24,7 @@
 
 ***
 ## Pressure jumps from very low to very high and pumps shuts-off
-* Tank initial pressure is too low
+* Tank initial pressure is too low (practically empty < 5 PSI)
 * Tank is water logged, membrane has ruptured
 * ???
 
@@ -73,11 +73,11 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 
 ## Max 1 in. Push-to-Connect x MIP Brass Adapter Fitting
-<img width="657" height="764" alt="image" src="https://github.com/user-attachments/assets/1cf58d18-1aff-4bd8-b7cb-9c5432154a47" />
+<img alt="image" src="https://github.com/user-attachments/assets/1cf58d18-1aff-4bd8-b7cb-9c5432154a47" />
 - https://www.homedepot.com/p/SharkBite-Max-1-in-Push-to-Connect-x-MIP-Brass-Adapter-Fitting-UR140A/332588745
 
 ## Max 1 in. Push-to-Connect Brass Coupling Fitting
-<img width="674" height="731" alt="image" src="https://github.com/user-attachments/assets/f391ec8b-86a6-4f7e-8e3c-4f79b6c1272c" />
+<img alt="image" src="https://github.com/user-attachments/assets/f391ec8b-86a6-4f7e-8e3c-4f79b6c1272c" />
 - https://www.homedepot.com/p/SharkBite-Max-1-in-Push-to-Connect-Brass-Coupling-Fitting-UR020A/332588650
 
 ##  ??
