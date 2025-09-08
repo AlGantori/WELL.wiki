@@ -80,7 +80,7 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 ![439e52f5-60af-48b5-a7f5-e7ee79946198](https://github.com/user-attachments/assets/7313d44a-503e-4fa6-92ce-3cebf0dbb6fe)
 
 
-##  ??
+##  Convert 1" FPT to Hose Garden using MIP to MHT  (brass)
 ![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
 
 
