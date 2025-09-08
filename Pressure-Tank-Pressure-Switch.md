@@ -112,6 +112,8 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 ##  Convert 3/4 FPT to Hose Garden using MIP to MHT  (brass)
 ![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
+<img alt="image" src="https://github.com/user-attachments/assets/518f1056-bc3e-40da-845a-a93c624857a4" />
+
 - https://www.homedepot.com/p/Everbilt-3-4-in-MHT-x-3-4-MIP-or-1-2-in-FIP-Brass-Multi-Adapter-Fitting-801709/300095988?MERCH=REC-_-brand_based_collection-_-300095972-_-0-_-n/a-_-n/a-_-n/a-_-n/a-_-n/a
 
 
