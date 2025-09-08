@@ -5,14 +5,26 @@
 
 ### Case1 (Too High): Initial Pressure = 32 and Switch Cut-In = 30 
 
-* All Water in tank is pushed out and switch Cut-In does NOT trigger ???
+* All Water in tank is pushed out and switch Cut-In does NOT trigger 
+* ???
 
 ### Case 2 (Too Low): Initial Pressure = 20 and Switch Cut-In = 30
 
+* Pressure will drop quickly from 30 to 20, even though the pump kicks in
 * ???
 
 ### Case 3 (Just Right): Initial Pressure = 28 and Switch Cut-In = 30
 
+* The tank pressure reaches 30 PSI and the pump kicks-in, 
+
+
+## Cut-Off pressure set too high eg. 80 PSI
+* pump struggles to reach target pressure
+* may burn the pump
+
+## Pressure jumps from very low to very high and pumps shuts-off
+* Tank initial pressure is too low
+* Tank is water logged, membrane has ruptured
 * ???
 
 
