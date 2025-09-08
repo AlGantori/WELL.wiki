@@ -50,26 +50,37 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 * Use a 1 1/4 to 1" reducer at the tank output
 * Use a 1" sharkbite coupler after tank, even though 1" PVC coupler can work, they can easily leak
 
-## 
-
-<img alt="image" src="https://github.com/user-attachments/assets/14a63d73-beb0-401d-b66e-8a02fa606a5e" />
-
-<img  alt="image" src="https://github.com/user-attachments/assets/cdabc37b-3559-4f6c-82ef-e17550e3c5ca" />
-
-<img  alt="image" src="https://github.com/user-attachments/assets/77236b60-c70c-47dd-a8a7-e6fa3d4acac8" />
-
-<img alt="image" src="https://github.com/user-attachments/assets/9c399e69-c218-4fb9-becc-92b3461e2bc0" />
-
-
-![439e52f5-60af-48b5-a7f5-e7ee79946198](https://github.com/user-attachments/assets/7313d44a-503e-4fa6-92ce-3cebf0dbb6fe)
-
-
-
-![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
 
 ## a 1 1/4 to 1" reducer PVC
 ![d32d9ef9-d662-472e-8d48-cbc400f07fac](https://github.com/user-attachments/assets/e1b57404-85a5-4ead-88c8-f1f6b15c66fb)
 - https://www.homedepot.com/p/Charlotte-Pipe-1-1-4-in-x-1-in-PVC-Schedule-40-Reducer-Bushing-PVC-02112-2600HD/203850932
+
+
+## Max 1 in. Push-to-Connect x MIP Brass Adapter Fitting
+<img width="657" height="764" alt="image" src="https://github.com/user-attachments/assets/1cf58d18-1aff-4bd8-b7cb-9c5432154a47" />
+- https://www.homedepot.com/p/SharkBite-Max-1-in-Push-to-Connect-x-MIP-Brass-Adapter-Fitting-UR140A/332588745
+
+
+##  ??
+<img alt="image" src="https://github.com/user-attachments/assets/14a63d73-beb0-401d-b66e-8a02fa606a5e" />
+
+##  ??
+<img  alt="image" src="https://github.com/user-attachments/assets/cdabc37b-3559-4f6c-82ef-e17550e3c5ca" />
+
+##  ??
+<img  alt="image" src="https://github.com/user-attachments/assets/77236b60-c70c-47dd-a8a7-e6fa3d4acac8" />
+
+##  ??
+<img alt="image" src="https://github.com/user-attachments/assets/9c399e69-c218-4fb9-becc-92b3461e2bc0" />
+
+##  ??
+![439e52f5-60af-48b5-a7f5-e7ee79946198](https://github.com/user-attachments/assets/7313d44a-503e-4fa6-92ce-3cebf0dbb6fe)
+
+
+##  ??
+![1a379563-80ba-4b7a-8424-1517a64d22b5](https://github.com/user-attachments/assets/f3c5e291-f655-4400-b617-69c12dce2099)
+
+
 
 
 
