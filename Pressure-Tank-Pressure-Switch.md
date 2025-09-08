@@ -50,16 +50,18 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 # Videos
 
+* Useful videos to watch
+
 ***
 ## Pressure Tank Comparison - Pro's and Con's, Stainless, Bladder, Diaphragm
 ![image](http://i.ytimg.com/vi/NPZw83Iypzg/sddefault.jpg)
 - https://www.youtube.com/watch?v=NPZw83Iypzg
 
 ***
-## How To Set Well Pressure Tank Air Pressure 
+## How To Set Well Pressure Tank Air Pressure (AKA Pre-Charge)
 ![image](http://i.ytimg.com/vi/GV1BLlCjqe4/sddefault.jpg)
 - https://www.youtube.com/watch?v=GV1BLlCjqe4
-- He is also using some sensor connected to the pump/power panel to monitor and notification to his watch... sense.com
+- He is also using some sensor connected to the pump/power panel to monitor and notification to his watch from... sense.com
 
 ***
 ## Buy Monitor - Sense
