@@ -42,16 +42,18 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 # Videos
 
+***
 ## Pressure Tank Comparison - Pro's and Con's, Stainless, Bladder, Diaphragm
 ![image](http://i.ytimg.com/vi/NPZw83Iypzg/sddefault.jpg)
 - https://www.youtube.com/watch?v=NPZw83Iypzg
 
+***
 ## How To Set Well Pressure Tank Air Pressure 
 ![image](http://i.ytimg.com/vi/GV1BLlCjqe4/sddefault.jpg)
 - https://www.youtube.com/watch?v=GV1BLlCjqe4
 - He is also using some sensor connected to the pump/power panel to monitor and notification to his watch... sense.com
 
-
+***
 ## Buy Monitor - Sense
 - starting at $300
 - https://sense.com/homes/buy-monitor/
@@ -64,7 +66,7 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 * Use a 1" MIP to Push-to-Connect
 * Use a 1" SharkBite coupler after the tank, even though 1" PVC coupler can work, they can easily leak
 
-
+***
 ## a 1 1/4 to 1" reducer PVC
 ![d32d9ef9-d662-472e-8d48-cbc400f07fac](https://github.com/user-attachments/assets/e1b57404-85a5-4ead-88c8-f1f6b15c66fb)
 - https://www.homedepot.com/p/Charlotte-Pipe-1-1-4-in-x-1-in-PVC-Schedule-40-Reducer-Bushing-PVC-02112-2600HD/203850932
