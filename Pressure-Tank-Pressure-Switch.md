@@ -64,7 +64,7 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 - He is also using some sensor connected to the pump/power panel to monitor and notification to his watch from... sense.com
 
 ***
-## Buy Monitor - Sense
+#### Buy Monitor - Sense
 - starting at $300
 - https://sense.com/homes/buy-monitor/
 
