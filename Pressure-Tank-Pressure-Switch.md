@@ -1,7 +1,7 @@
 
 # Question and Answers
 
-## what are the reasons for setting the initial tank pressure to switch Cut-In pressure MINUS 2PSI?
+## What are the reasons for setting the initial tank pressure to switch Cut-In pressure MINUS 2 PSI?
 
 ### Case1 (High): Initial Pressure = 32 and Switch Cut-In = 30 
 
