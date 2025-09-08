@@ -112,7 +112,7 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 ## 4 oz. Tru-Blu Pipe Thread Sealant with PTFE
 -  Use Tru-Blu in addition to Teflon Tape
 <img  alt="image" src="https://github.com/user-attachments/assets/5ed487d7-3be8-4774-8eff-2c59c642798e" />
-* 4 oz. Tru-Blu Pipe Thread Sealant with PTFE
+
 
 
 ---
