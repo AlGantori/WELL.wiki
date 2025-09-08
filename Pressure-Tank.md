@@ -8,9 +8,9 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/14a63d73-beb0-401d-b66e-8a02fa606a5e" />
 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cdabc37b-3559-4f6c-82ef-e17550e3c5ca" />
+<img  alt="image" src="https://github.com/user-attachments/assets/cdabc37b-3559-4f6c-82ef-e17550e3c5ca" />
 
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/77236b60-c70c-47dd-a8a7-e6fa3d4acac8" />
+<img  alt="image" src="https://github.com/user-attachments/assets/77236b60-c70c-47dd-a8a7-e6fa3d4acac8" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/9c399e69-c218-4fb9-becc-92b3461e2bc0" />
 
