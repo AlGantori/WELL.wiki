@@ -1,5 +1,11 @@
 
 
+## Installation
+
+* Use a 1" sharkbite coupler after tank, eventhough 1" PVC coupler can work, they can easily leak
+
+## 
+
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/14a63d73-beb0-401d-b66e-8a02fa606a5e" />
 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/cdabc37b-3559-4f6c-82ef-e17550e3c5ca" />
