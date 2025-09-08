@@ -1,7 +1,7 @@
 
 # Question and Answers
 
-## What are the reasons for setting the initial tank pressure to switch Cut-In pressure MINUS 2 PSI?
+## What are the reasons for setting the initial tank pressure to THE switch Cut-In pressure MINUS 2 PSI?
 
 * Initial tank pressure is also known as Pre-Charge
 
