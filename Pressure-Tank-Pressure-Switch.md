@@ -47,8 +47,9 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 
 # Installation Parts
 
-* Use a 1 1/4 to 1" reducer at the tank output
-* Use a 1" sharkbite coupler after tank, even though 1" PVC coupler can work, they can easily leak
+* Use a 1-1/4 MIP to 1" FIP reducer at the tank 1-1/4 FIP output
+* Use a 1" MIP to Push-to-Connect
+* Use a 1" sharkbite coupler after the tank, even though 1" PVC coupler can work, they can easily leak
 
 
 ## a 1 1/4 to 1" reducer PVC
