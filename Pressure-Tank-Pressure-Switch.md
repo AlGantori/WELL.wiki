@@ -87,6 +87,12 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 - https://youtu.be/ZAvcTcYy13U
 
 ***
+## What Is A Constant Pressure System For A Well? An Aquavar Solo System Review
+![image](http://i.ytimg.com/vi/l8zaVI1raoU/sddefault.jpg)
+- https://www.youtube.com/watch?v=l8zaVI1raoU
+
+
+***
 ## Constant Pressure System VS Standard Pressure System
 ![image](http://i.ytimg.com/vi/lvEwNmCEqIM/sddefault.jpg)
 - https://www.youtube.com/watch?v=lvEwNmCEqIM
@@ -96,6 +102,9 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 ![image](http://i.ytimg.com/vi/s7fSPlRCU1I/sddefault.jpg)
 - https://www.youtube.com/watch?v=s7fSPlRCU1I
 - a Digital Pump Control again just a fine tune, fancy, version of the regular pressure switch, I think
+
+
+
 
 
 ***
