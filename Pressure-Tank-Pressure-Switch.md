@@ -26,13 +26,13 @@
 
 ***
 ## Pressure jumps from very low to very high and pumps shuts-off
-* Tank initial pressure is too low (practically empty < 5 PSI)
+* Tank initial pressure is too low (practically empty < 5 PSI). The water rises inside the tank without any resistance and practically fills the tank as if there is no bladder inside.
+
 * Tank is water logged, membrane has ruptured.
     * **Explanation**: water has went past the membrane and now fills the whole tank.
 As soon as the water reaches the top of the tank, it's like hitting a wall and the pressure max out, the pump shuts-off. 
-However, as soon as you use some water, the pressure drops quickly.  This is because the bladder is no longer 
-providing the "spring" effect as the water drops from Cut-Off (50) to Cut-in (30) pressures very quickly. 
-Because of this sudden pressure loss the Cut-In pressure is reached too quickly and the pump restarts.
+Even though there is a lot of water in the tank, as soon as you use some water, the pressure drops quickly.  This is because the bladder is no longer 
+providing the "spring" effect pushing down on the water. So as the water drops from Cut-Off (50) pressure, the Cut-in (30) pressure is reached very quickly. This sudden pressure loss causes the Cut-In pressure to be reached too quickly and the pump restarts.
 
 * ???
 
