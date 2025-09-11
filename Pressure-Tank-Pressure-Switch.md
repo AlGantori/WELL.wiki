@@ -30,10 +30,9 @@
 * Tank is water logged, membrane has ruptured.
     * **Explanation**: water has went past the membrane and now fills the whole tank.
 As soon as the water reaches the top of the tank, it's like hitting a wall and the pressure max out, the pump shuts-off. 
-However, as soon as you use some water the pressure drops quickly, because bladder is no longer 
-providing the "spring" effect as the water drops from Cut-Off (50) to Cut-in (30) pressures. 
-The pump restarts because the cut-In pressure is reached
-too quickly.
+However, as soon as you use some water, the pressure drops quickly.  This is because the bladder is no longer 
+providing the "spring" effect as the water drops from Cut-Off (50) to Cut-in (30) pressures very quickly. 
+Because of this sudden pressure loss the Cut-In pressure is reached too quickly and the pump restarts.
 
 * ???
 
@@ -42,6 +41,9 @@ too quickly.
 * pressure reaches Cut-Off, but soon after, pressure drops slowly or fast
 * Check valve is leaking or stuck open.
 * ???
+
+**Symptoms**: all faucets are closed, no known water usage is occurring, however the water pressure drops slow or fast.
+
 
 ***
 ## TODO Misc....
