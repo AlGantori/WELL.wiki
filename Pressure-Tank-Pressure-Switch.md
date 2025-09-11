@@ -91,6 +91,12 @@ Perhaps we can lower the range Cut-IN and Cut-OFF and see if the gauge needle dr
 ![image](http://i.ytimg.com/vi/lvEwNmCEqIM/sddefault.jpg)
 - https://www.youtube.com/watch?v=lvEwNmCEqIM
 
+***
+## Try this instead of buying $3500 VFD constant pressure pump
+![image](http://i.ytimg.com/vi/s7fSPlRCU1I/sddefault.jpg)
+- https://www.youtube.com/watch?v=s7fSPlRCU1I
+- a Digital Pump Control again just a fine tune, fancy, version of the regular pressure switch, I think
+
 
 ***
 # Installation Parts
