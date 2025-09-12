@@ -9,6 +9,6 @@
     - 38 if we have 40..60 switch
 6. Restart well pump
 7. Watch for cut-Off pressure
-7. Open a faucet and watch for Cut-In pressure which should restart the pump.
+#. Open a faucet and watch for Cut-In pressure which should restart the pump.
 #. Re-open water input cold valve.
 
