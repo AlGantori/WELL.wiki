@@ -15,6 +15,7 @@
 - https://www.amazon.com/dp/B0F6TMD3YL
 
 ***
-<img width="871" height="959" alt="image" src="https://github.com/user-attachments/assets/978e425b-09ea-4e72-8168-bd317e236011" />
+<img alt="image" src="https://github.com/user-attachments/assets/978e425b-09ea-4e72-8168-bd317e236011" />
 
 - https://www.amazon.com/dp/B0FJS5FQGL
+
