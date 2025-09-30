@@ -5,6 +5,20 @@
 ## Polylok Risers
 - https://www.amazon.com/vdp/0c6a9ef6aabc467f98451d4b4d825819?product=B087XCM7D1&ref=cm_sw_wa_r_ib_mb_gl10qwAZVwaQH
 
+
+***
+## DIY Septic Tank Outlet Baffle Repair
+- https://youtu.be/l8UvTkgmFsc?feature=shared
+
+## Understanding the Inlet Baffle Dilemma in Septic Tanks
+
+<img width="1920" height="1370" alt="image" src="https://github.com/user-attachments/assets/d113fdba-31f3-49b6-a23e-6ea5b2568bec" />
+- They don't explain how inlet baffles prevent "hydraulic Overload"?
+- https://www.nxtlevelhomeinspections.com/the-inlet-baffle-debate-to-install-or-not-to-install-in-septic-tanks
+
+## Maintenance
+- https://www.nxtlevelhomeinspections.com/septic-tank-maintenance-a-comprehensive-guide-for-homeowners
+
 ***
 
 # Venting 
